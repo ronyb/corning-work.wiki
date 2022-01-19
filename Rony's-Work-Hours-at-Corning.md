@@ -5,7 +5,7 @@
 1. 19.12.21 – 9 hours
 1. 23.12.21 – 4.5 hours
 
-**November 2021 - 9 days**
+### November 2021 - 9 days
 1. 02.11.21 – 9 hours
 1. 03.11.21 – 9 hours
 1. 10.11.21 – 9 hours
@@ -16,18 +16,18 @@
 1. 24.11.21 – 9 hours
 1. 28.11.21 – 9 hours
 
-**October 2021 - 4.5 days**
+### October 2021 - 4.5 days
 1. 06.10.21 – 9 hours
 1. 14.10.21 – 9 hours
 1. 21.10.21 – 9 hours
 1. 27.10.21 – 4.5 hours
 1. 28.10.21 – 9 hours
 
-**September 2021 - 2 days**
+### September 2021 - 2 days
 1. 23.9.21 – 9 hours
 1. 30.9.21 – 6 hours
 
-**August 2021 - 3 days**
+### August 2021 - 3 days
 1. 11.8.21 – 9 hours
 1. 17.8.21 – 9 hours
 1. 24.8.21 – 9 hours
