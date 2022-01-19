@@ -1,4 +1,4 @@
-### January 2022
+### January 2022 (not finished)
 1. 02.01.22 - 1 day
 1. 06.01.22 - 1 day
 1. 12.01.22 - 1 day
