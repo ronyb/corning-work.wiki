@@ -27,7 +27,7 @@
 1. 23.9.21 – 9 hours
 1. 30.9.21 – 6 hours
 
-**August 2021 - 3 Days**
+**August 2021 - 3 days**
 1. 11.8.21 – 9 hours
 1. 17.8.21 – 9 hours
 1. 24.8.21 – 9 hours
