@@ -1,3 +1,10 @@
+**December 2021 - 4 days**
+1. 05.12.21 – 9 hours
+1. 12.12.21 – 5.5 hours
+1. 16.12.21 – 9 hours
+1. 19.12.21 – 9 hours
+1. 23.12.21 – 4.5 hours
+
 **November 2021 - 9 days**
 1. 02.11.21 – 9 hours
 1. 03.11.21 – 9 hours
