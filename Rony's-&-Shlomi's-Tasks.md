@@ -10,7 +10,7 @@ Goal: running (Work on it with Itzik)
 1. To add all code related to “HCM login and map load“ one time execute before each test (or the general test with parametrize).
 1. Add all test parameters to general according to the map. (required to see the map xsl files before)
 
-### support Shlomi with Python Course content
+### Support Shlomi with Python Course content
 Goal: Internal Python Course for non SW engineers 
 
 ### SW download and map validation
