@@ -1,4 +1,4 @@
-### January 2022 (not finished)
+### January 2022 - 5 days
 1. 02.01.22 - 9 hours
 1. 06.01.22 - 9 hours
 1. 12.01.22 - 9 hours
