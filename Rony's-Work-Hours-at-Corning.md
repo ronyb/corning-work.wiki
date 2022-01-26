@@ -3,6 +3,7 @@
 1. 06.01.22 - 9 hours
 1. 12.01.22 - 9 hours
 1. 19.01.22 - 9 hours
+1. 26.01.22 - 9 hours
 
 ### December 2021 - 4 days
 1. 05.12.21 - 9 hours
