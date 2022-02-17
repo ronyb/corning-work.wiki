@@ -1,5 +1,6 @@
 ### February 2022
 1. 10.02.22 - 9 hours
+1. 17.02.22 - 9 hours
 
 ### January 2022 - 5 days
 1. 02.01.22 - 9 hours
