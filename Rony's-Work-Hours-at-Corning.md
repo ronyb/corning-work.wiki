@@ -1,5 +1,9 @@
-### March 2022
+### March 2022 - 2.5 days
 1. 03.03.22 - 4.5 hours
+1. 10.03.22 - 4.5 hours
+1. 20.03.22 - 4.5 hours
+1. 24.03.22 - 4.5 hours
+1. 27.03.22 - 4.5 hours
 
 ### February 2022 - 2 days
 1. 10.02.22 - 9 hours
