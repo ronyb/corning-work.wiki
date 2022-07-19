@@ -1,3 +1,6 @@
+### July 2022 - ? work days
+1. 12.07.22 - 5 hours
+
 ### June 2022 - 2 work days
 1. 09.06.22 - 9 hours
 1. 23.06.22 - 9 hours
